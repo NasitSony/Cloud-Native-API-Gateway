@@ -27,12 +27,13 @@ An API Gateway provides a **single entry point** that centralizes these responsi
 
 ## 🏗️ Architecture
 
-
+```bash
 Client
 ↓
 API Gateway (Spring Boot)
 ↓
 Backend Services (extensible)
+```
 
 
 ### Responsibilities of the Gateway:
@@ -82,6 +83,7 @@ Backend Services (extensible)
 ```bash
 git clone https://github.com/NasitSony/Cloud-Native-API-Gateway.git
 cd Cloud-Native-API-Gateway
+```
 
 2️⃣ Configure environment
 
@@ -89,12 +91,16 @@ Set required environment variables (e.g., JWT secret)
 
 3️⃣ Run the application
 
+```bash
 ./mvnw spring-boot:run
+```
 
 4️⃣ Run with Docker (optional)
 
+```bash
 docker build -t api-gateway .
 docker run -p 8080:8080 api-gateway
+```
 
 🔍 Example Flow
 
